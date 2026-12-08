@@ -1,0 +1,28 @@
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 133199 (/home/stefan0/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/bin/python3.12)
+==PROF== Profiling "kernel_cutlass_kernel_flashin..." - 0: 0%....50%....100% - 41 passes
+CASE n=5120 k=17408 m=1 plan=old tile=64x128
+==PROF== Profiling "kernel_cutlass_kernel_flashin..." - 1: 0%....50%....100% - 41 passes
+CASE n=5120 k=17408 m=1 plan=new tile=16x64
+==PROF== Profiling "kernel_cutlass_kernel_flashin..." - 2: 0%....50%....100% - 41 passes
+CASE n=5120 k=17408 m=32 plan=old tile=64x128
+==PROF== Profiling "kernel_cutlass_kernel_flashin..." - 3: 0%....50%....100% - 41 passes
+CASE n=5120 k=17408 m=32 plan=new tile=32x64
+==PROF== Profiling "kernel_cutlass_kernel_flashin..." - 4: 0%....50%....100% - 41 passes
+CASE n=34816 k=5120 m=1 plan=old tile=64x128
+==PROF== Profiling "kernel_cutlass_kernel_flashin..." - 5: 0%....50%....100% - 41 passes
+CASE n=34816 k=5120 m=1 plan=new tile=16x128
+==PROF== Profiling "kernel_cutlass_kernel_flashin..." - 6: 0%....50%....100% - 41 passes
+CASE n=34816 k=5120 m=32 plan=old tile=64x128
+==PROF== Profiling "kernel_cutlass_kernel_flashin..." - 7: 0%....50%....100% - 41 passes
+CASE n=34816 k=5120 m=32 plan=new tile=32x128
+==PROF== Profiling "kernel_cutlass_kernel_flashin..." - 8: 0%....50%....100% - 41 passes
+CASE n=5120 k=5120 m=1 plan=old tile=64x128
+==PROF== Profiling "kernel_cutlass_kernel_flashin..." - 9: 0%....50%....100% - 41 passes
+CASE n=5120 k=5120 m=1 plan=new tile=16x64
+==PROF== Profiling "kernel_cutlass_kernel_flashin..." - 10: 0%....50%....100% - 41 passes
+CASE n=5120 k=5120 m=32 plan=old tile=64x128
+==PROF== Profiling "kernel_cutlass_kernel_flashin..." - 11: 0%....50%....100% - 41 passes
+CASE n=5120 k=5120 m=32 plan=new tile=32x64
+==PROF== Disconnected from process 133199
+==PROF== Report: /home/stefan0/llms/qwen4/bench/pr/fi-main/../nprof/maxq.ncu-repz

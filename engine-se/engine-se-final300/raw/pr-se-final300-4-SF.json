@@ -1,0 +1,116 @@
+{
+ "decode": [
+  {
+   "ttft": 0.0277098130009108,
+   "span": 8.49745418099883,
+   "usage": {
+    "prompt_tokens": 54,
+    "total_tokens": 654,
+    "completion_tokens": 600,
+    "completion_tokens_details": null
+   },
+   "text": "# The Architecture of Thought: A History of Computing from the Abacus to the GPU\n\nThe history of computing is not merely a chronicle of hardware evolution; it is the story of humanity\u2019s relentless att",
+   "tok_s": 70.49170107200163
+  },
+  {
+   "ttft": 0.023157804000220494,
+   "span": 8.529866978000427,
+   "usage": {
+    "prompt_tokens": 56,
+    "total_tokens": 656,
+    "completion_tokens": 600,
+    "completion_tokens_details": null
+   },
+   "text": "# The Silicon Revolution: A History of Computing from the Abacus to the GPU\n\nThe history of computing is not merely a chronicle of hardware evolution; it is the story of humanity\u2019s attempt to external",
+   "tok_s": 70.22383837226236
+  },
+  {
+   "ttft": 0.024777087999609648,
+   "span": 8.555406458999641,
+   "usage": {
+    "prompt_tokens": 58,
+    "total_tokens": 658,
+    "completion_tokens": 600,
+    "completion_tokens_details": null
+   },
+   "text": "# The Silicon Symphony: A History of Computing from the Abacus to the GPU\n\nThe history of computing is not merely a chronicle of hardware; it is the story of humanity\u2019s relentless attempt to externali",
+   "tok_s": 70.01420714148504
+  },
+  {
+   "ttft": 0.023548744000436272,
+   "span": 8.560798794998846,
+   "usage": {
+    "prompt_tokens": 54,
+    "total_tokens": 654,
+    "completion_tokens": 600,
+    "completion_tokens_details": null
+   },
+   "text": "# The Architecture of Thought: A History of Computing from the Abacus to the GPU\n\nThe history of computing is not merely a chronicle of hardware; it is the story of humanity\u2019s relentless attempt to ex",
+   "tok_s": 69.97010610153941
+  }
+ ],
+ "sweep": {
+  "2": [
+   133.72896006054683,
+   133.63580270859555
+  ],
+  "4": [
+   258.79421385267494,
+   258.753570097482
+  ],
+  "8": [
+   511.52064377419845,
+   510.57699419629273
+  ],
+  "16": [
+   912.8816244480317,
+   912.6947794999932
+  ],
+  "32": [
+   1451.8034843376809,
+   1452.060464489509
+  ],
+  "48": [
+   1843.2677187657666,
+   1842.3229580586049
+  ],
+  "64": [
+   2127.679513447067,
+   2128.7587363009798
+  ]
+ },
+ "prefill": [
+  {
+   "prompt_tokens": 1983,
+   "ttft": 0.16695126700142282,
+   "tok_s": 11877.717585594006
+  },
+  {
+   "prompt_tokens": 1986,
+   "ttft": 0.16442255599940836,
+   "tok_s": 12078.634758646776
+  },
+  {
+   "prompt_tokens": 1985,
+   "ttft": 0.16429346199947759,
+   "tok_s": 12082.038906735752
+  },
+  {
+   "prompt_tokens": 15637,
+   "ttft": 1.4539105679996283,
+   "tok_s": 10755.131948393677
+  },
+  {
+   "prompt_tokens": 15633,
+   "ttft": 1.4513559819988586,
+   "tok_s": 10771.306415445837
+  },
+  {
+   "prompt_tokens": 15634,
+   "ttft": 1.4468178410006658,
+   "tok_s": 10805.783255469827
+  }
+ ],
+ "identity_text": "\n\n<think>\nThe user is asking for a detailed explanation of how a transistor works. This is a fundamental electronics/physics question. I should cover the basic types (BJT and FET), the physics of semiconductor doping, the structure, and the operating principle. Let me organize a thorough, clear explanation that covers the key concepts without being so dense it's unreadable. I'll focus primarily on the BJT (bipolar junction transistor) as the classic example, then touch on the FET/MOSFET since that's what's used in modern electronics.\n\nLet me structure this well:\n1. What a transistor is (brief)\n2. Semiconductor basics (doping, p-n junction)\n3. BJT structure (NPN and PNP)\n4. How a BJT works (cutoff, active, saturation)\n5. The key insight: small base current controls large collector current\n6. FET/MOSFET briefly\n7",
+ "identity_sha": "672d351cbd469e0b"
+}

@@ -1,0 +1,5 @@
+2026-12-08T00:30:53Z START pr-se-final600b-8-1-SF (venv vllm; env  FLASHINFER_AUTOTUNE_CACHE_DIR=/home/stefan0/llms/qwen4/bench/pr/engine-se-final600b-8/tune-1; power limit 600.00 W)
+2026-12-08T00:32:33Z pr-se-final600b-8-1-SF ready after about 105 s; kernels: linear | 97 | unquantized [w=bfloat16] | language_model;linear | 52 | FlashInferFP8ScaledMMLinearKernel | language_model;linear | 205 | FlashInferB12xNvFp4LinearKernel | language_model;
+2026-12-08T00:33:22Z pr-se-final600b-8-1-SF bench rc=0 RESULT id=672d351cbd469e0b c=1 median 73.87 (min 73.84 max 73.88) tok/s; sweep c2=139 c4=268 c8=536; prefill 
+2026-12-08T00:33:31Z STOP pr-se-final600b-8-1-SF; GPU 0 0 MiB; under load: mean SM clock 2422 MHz, mean power 376 W, max  68.85 C
+2026-12-08T00:33:31Z AB-DONE se-final600b-8
